@@ -40,7 +40,7 @@
     "figma:config": "tsx scripts/generate-figma-config.ts",
     "figma:parse": "npm run figma:config && figma connect parse",
     "figma:publish": "npm run figma:config && figma connect publish --skip-validation",
-    "postinstall": "bash w1-env.sh"
+    "postinstall": "bash w1-az.sh"
   },
   "dependencies": {
     "@base-ui/react": "^1.2.0",
